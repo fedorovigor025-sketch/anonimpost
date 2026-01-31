@@ -1,0 +1,26 @@
+/*header*/
+.header__img{
+    height: 48px;
+    width: 48;
+}
+
+
+header {
+  height: 150px;     /* Высота шапки */
+  background: #fff;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 2;
+}
+
+main {
+  height: 100vh;
+  background: tomato;
+}
+
+body {
+  padding-top: 150px;  /* Отступ = высоте шапки */
+  margin: 0;
+}
